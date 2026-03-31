@@ -1,0 +1,49 @@
+# Scripts gerados para o Agendador do Windows
+.scheduler/
+
+# Logs / falhas ao abrir pelo .bat
+abrir_hub_ultimo.log
+crash_automation_hub.txt
+agendado_execucao.log
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Perfis de navegador / sessões locais
+.profiles/
+
+# Capturas de debug (geradas em runtime)
+assets/debug/
+
+# Tarefas reais (podem conter caminhos, e-mails e segredos) — use o exemplo versionado
+tasks/tarefas.json
+
+# Arquivos locais frequentemente sensíveis (ajuste se quiser versionar algum)
+brevo_api_key.txt
+email.txt
+senha.txt
+destinatarios.txt
+contatos.CSV
+assunto.txt
+corpo_email.txt
+url_evoklin.txt
+
+# Credenciais / modelos locais em tasks/
+tasks/facebook_email.txt
+tasks/facebook_password.txt
+tasks/*_password*.txt
+tasks/*_email*.txt
+
+# Capturas temporárias na pasta de referência (opcional)
+assets/images_referencia/capture_*.png
+
+# IDE
+.idea/
+.vscode/
+*.swp

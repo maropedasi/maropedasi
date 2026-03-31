@@ -1,0 +1,10 @@
+PySide6
+pyautogui
+pyscreeze
+pillow
+pyperclip
+playwright
+pandas
+openpyxl
+requests
+

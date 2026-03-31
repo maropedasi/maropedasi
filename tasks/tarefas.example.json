@@ -1,0 +1,39 @@
+[
+  {
+    "name": "Exemplo - aguardar 1 segundo",
+    "steps": [
+      {
+        "type": "wait",
+        "seconds": 1.0
+      }
+    ]
+  },
+  {
+    "name": "Exemplo - for_each_txt_row (modelo)",
+    "steps": [
+      {
+        "type": "for_each_txt_row",
+        "txt_path": "C:/caminho/para/seu_arquivo.csv",
+        "delimiter": ",",
+        "file_encoding": "utf-8",
+        "skip_lines": 1,
+        "total_timeout": 1800.0,
+        "steps": [
+          {
+            "type": "press",
+            "key": "f7"
+          },
+          {
+            "type": "wait",
+            "seconds": 1.5
+          },
+          {
+            "type": "paste",
+            "text": "{{col1}}",
+            "delay": 0.1
+          }
+        ]
+      }
+    ]
+  }
+]
