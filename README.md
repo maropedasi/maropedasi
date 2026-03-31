@@ -222,3 +222,5 @@ de um passo `click_image`.
 Opcionalmente, use `Capturar coordenada`: apos 3 segundos ele captura a posicao atual do mouse e copia um snippet JSON
 de `click_coordinate` para colar no editor de tarefas.
 
+#   m a r o p e d a s i  
+ 
